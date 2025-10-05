@@ -1,0 +1,12 @@
+import os
+
+PROMETHEUS_URL = os.getenv("PROMETHEUS_URL")
+CHUNK_DURATION = int(os.getenv("CHUNK_DURATION_HOURS", "3"))
+MIN_SPLIT_DURATION = int(os.getenv("MIN_SPLIT_DURATION_HOURS", "12"))
+MAX_WORKERS = int(os.getenv("MAX_WORKERS", "4"))
+REQUEST_TIMEOUT = int(os.getenv("REQUEST_TIMEOUT", "60"))
+
+GUNICORN_PORT = int(os.getenv("GUNICORN_PORT", "8080"))
+GUNICORN_WORKERS = int(os.getenv("GUNICORN_WORKERS", "4"))
+GUNICORN_TIMEOUT = int(os.getenv("GUNICORN_TIMEOUT", "300"))
+GUNICORN_LOGLEVEL = os.getenv("GUNICORN_LOGLEVEL", "info")

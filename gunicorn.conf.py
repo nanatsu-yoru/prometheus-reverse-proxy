@@ -1,0 +1,12 @@
+from config import (
+    GUNICORN_LOGLEVEL,
+    GUNICORN_PORT,
+    GUNICORN_TIMEOUT,
+    GUNICORN_WORKERS,
+)
+
+bind = f"0.0.0.0:{GUNICORN_PORT}"
+workers = GUNICORN_WORKERS
+timeout = GUNICORN_TIMEOUT
+loglevel = GUNICORN_LOGLEVEL
+max_requests = 1024
